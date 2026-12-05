@@ -118,3 +118,7 @@ without kpsdk headers. p.js = 158,783 B (same shared build as Twitch's
 | `artifacts/integrity-full.json` | Twitch cd/ct/h/v + v4.local response |
 | `artifacts/live-capture.json` | the captured session tokens |
 | `artifacts/flow.json`, `ct-capture.json`, `modify-test.json` | FootLocker evidence |
+
+---
+
+> **2026-12-05 Deep Static RE Addendum:** Follow-up full-bundle static unpacking and re-validation findings are documented in [DEEP_STATIC_RE_2026_12_05.md](DEEP_STATIC_RE_2026_12_05.md) and integrated into [README.md](README.md).

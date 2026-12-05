@@ -275,3 +275,4 @@ VERIFY: minted ct accepted on protected endpoint
 - We did **not** mint a fresh `ct` server-side, decrypt the `v4.local` token, or touch any account.
 - The VM bytecode (~158 KB) was **not re-implemented**; the findings are at the protocol/payload layer. Static disassembly of the full instruction stream plus a short execution trace; the bytecode blob was captured and decoded but not fully understood.
 - No interstitial was solved; all observations are from benign loads.
+- **Deep static RE companion (2026-12-05):** [`DEEP_STATIC_RE_2026_12_05.md`](DEEP_STATIC_RE_2026_12_05.md)

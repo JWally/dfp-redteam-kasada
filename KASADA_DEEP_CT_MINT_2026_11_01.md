@@ -107,3 +107,7 @@ Caveats (honest):
 | `trace.txt` / `browser-out-trace.json` | execution trace of the SDK bootstrap (1,182 instr) |
 | `harness.js`, `build-hooked*.js`, `run-browser.mjs` | instrumentation pipeline (node + CDP) |
 | `tl-capture.json` | live twitch flow capture (proves no `/tl` POST) |
+
+---
+
+> **2026-12-05 Deep Static RE Addendum:** Follow-up full-bundle static unpacking and re-validation findings are documented in [DEEP_STATIC_RE_2026_12_05.md](DEEP_STATIC_RE_2026_12_05.md) and integrated into [README.md](README.md).
